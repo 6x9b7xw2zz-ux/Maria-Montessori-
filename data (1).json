@@ -1,0 +1,64 @@
+{
+  "titolo": "Sulle orme di Maria Montessori: per le vie di Roma [cite: 1]",
+  "descrizione": "Progettazione di un'esperienza culturale in 5 tappe [cite: 2]",
+  "autrice": "Flavia Marani [cite: 3]",
+  "corso": "Corso di ingegneria gestionale [cite: 3]",
+  "introduzione": {
+    "titolo": "Chi era Maria Montessori? [cite: 4]",
+    "dettagli": "Maria Montessori è stata una pedagogista, medico e scienziata italiana, nota per aver sviluppato il metodo Montessori, un approccio educativo innovativo basato sull'autonomia, la libertà e il rispetto dei tempi naturali di apprendimento dei bambini. [cite: 5] Il suo lavoro ha rivoluzionato l'educazione in tutto il mondo, influenzando ancora oggi scuole e insegnanti. [cite: 6]"
+  },
+  "tappe": [
+    {
+      "id": 1,
+      "nome": "Explora, il museo dei bambini [cite: 8, 12]",
+      "indirizzo": "Via Flaminia 80/86 [cite: 13]",
+      "descrizione": "È un museo interattivo dedicato ai bambini, dove si impara a giocare. [cite: 16] È uno spazio educativo dedicato ai bambini e bambine dai 0 a 11 anni, in cui tutto è costruito per essere toccato, esplorato e sperimentato in prima persona. [cite: 17] All'interno del museo si trovano attività pratiche: i bambini possono fare esperimenti scientifici, giocare in ambienti che imitano la vita reale. [cite: 18] L'idea principale è il 'learning by doing', cioè imparare facendo e divertendosi. [cite: 19]",
+      "spostamento_successivo": {
+        "destinazione": "Museo della didattica [cite: 30]",
+        "istruzioni": [
+          "Partendo dal museo Explora, camminare per 400 metri fino alla metro A Flaminia [cite: 31]",
+          "Fare 3 fermate e scendere a Repubblica [cite: 32]",
+          "Camminare fino alla destinazione (200 metri) [cite: 33]"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "nome": "Museo storico dell'insegnamento Mauro Laeng [cite: 20]",
+      "indirizzo": "Piazza della Repubblica 10 [cite: 21]",
+      "descrizione": "Il Museo della Didattica Mauro Laeng è un museo situato a Roma dedicato alla storia della scuola e dei metodi educativi. [cite: 24] Prende il nome dal pedagogista Mauro Laeng, che ha contribuito allo studio e allo sviluppo della didattica in Italia. [cite: 25] Il museo raccoglie e conserva numerosi materiali scolastici del passato, come libri di testo, quaderni, sussidi didattici, giochi educativi e arredi scolastici. [cite: 26] Attraverso questi oggetti è possibile ricostruire come si svolgeva la vita in classe nelle diverse epoche e capire come sono cambiati nel tempo i metodi di insegnamento e di apprendimento. [cite: 27] Oltre alla parte espositiva, il museo propone anche attività didattiche laboratori, pensati soprattutto per studenti e visitatori, che permettono di sperimentare direttamente alcuni strumenti e approcci educativi. [cite: 28] In questo modo non si limita a raccontare la storia della scuola, ma invita a riflettere su come si impara e su come l’educazione si sia evoluta fino ai giorni nostri. [cite: 29]",
+      "spostamento_successivo": {
+        "destinazione": "La prima casa dei bambini [cite: 49]",
+        "istruzioni": [
+          "Partendo dal museo della didattica, camminare per circa 200 metri fino alla metro A Repubblica [cite: 50]",
+          "Fare 2 fermate e scendere a Vittorio Emanuele [cite: 51]",
+          "Camminare fino alla destinazione (1,1 kilometri) [cite: 52]"
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "nome": "La prima casa dei bambini [cite: 34, 36]",
+      "indirizzo": "Via dei marsi 58 (zona san lornzo) [cite: 35]",
+      "descrizione": "Si trovava a Roma, nel quartiere di San Lorenzo, in via dei Marsi, ed è stata inaugurata il 6 gennaio 1907. [cite: 38] Si trattava di una scuola dell’infanzia innovativa, nata per accogliere bambini tra i 3 e i 6 anni, soprattutto provenienti da famiglie operaie. [cite: 39] Era un ambiente molto diverso dalle scuole tradizionali: più che una classe, era una vera e propria “casa” pensata a misura di bambino, con mobili piccoli e materiali adatti a essere usati in autonomia. [cite: 40] Qui i bambini non seguivano lezioni frontali, ma imparavano attraverso attività pratiche, come prendersi cura di sé, dell’ambiente e degli oggetti, sviluppando indipendenza, concentrazione e senso di responsabilità. [cite: 41] Questo luogo fu fondamentale perché proprio lì nacque e si sviluppò il metodo Montessori, destinato poi a diffondersi in tutto il mondo. [cite: 42]",
+      "curiosita_san_lorenzo": "La scelta di San Lorenzo non fu casuale: all’epoca era un quartiere popolare e povero, abitato soprattutto da famiglie operaie. [cite: 44] Molti bambini vivevano in condizioni difficili e spesso restavano senza cure o senza un’educazione adeguata. [cite: 45] Proprio per questo si volle creare un luogo che li accogliesse e li aiutasse a crescere in modo sano e ordinato. [cite: 46] Maria Montessori accettò questa sfida perché vedeva in quei bambini la possibilità di dimostrare che, se messi nelle condizioni giuste, tutti possono apprendere e sviluppare autonomia. [cite: 47] Il successo dell’esperimento a San Lorenzo dimostrò l’efficacia del suo metodo, che poi si diffuse in tutto il mondo. [cite: 48]",
+      "spostamento_successivo": {
+        "destinazione": "Cimitero del Verano [cite: 63]",
+        "istruzioni": [
+          "Dalla prima casa dei bambini, camminare per 350 metri fino alla fermata P.le Tiburtino [cite: 64]",
+          "Prendere l'autobus 71 e fare 3 fermate e scendere alla fermata Verano [cite: 65]",
+          "Camminare fino alla destinazione (250 metri) [cite: 66]"
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "nome": "Cimitero monumentale del Verano [cite: 53]",
+      "indirizzo": "Piazzale del verano 1 [cite: 54]",
+      "descrizione": "Un cimitero situato nel quartiere Tiburtino, vicino San Lorenzo, considerato un vero e proprio museo c'è all'aperto che racchiude secoli di storia, arte e memoria collettiva italiana. [cite: 57] È un luogo di straordinaria importanza per diversi motivi: patrimonio artistico (ospita sculture mausolei e architetture che spaziano dal neoclassicismo al liberty), è il luogo dove riposano i protagonisti della storia italiana come poeti attori politici e scienziati, la sua struttura si estende su circa 83 ettari e comprende sezioni storiche come il quadriportico, il pincetto e il sacrario militare. [cite: 58]",
+      "collegamenti_montessori": "Maria Montessori venne sepolta in Olanda, ma nel cimitero del Verano si trova la tomba monumentale della famiglia Montessori che la ricorda come 'un illustre scienziato e pedagogista che dedicò tutta la sua vita al rinnovamento e dal progresso spirituale dell'umanità attraverso il bambino'. [cite: 60] Il Verano e San Lorenzo rappresentano quindi il fulcro geografico, dove la Montessori trasformò la sua pratica medica in una rivoluzione educativa senza precedenti. [cite: 61] All'interno del Verano sono sepolti molti dei collaboratori e delle figure che hanno sostenuto il metodo Montessori nei suoi primi anni romani, rendendo il cimitero una mappa silenziosa della rete intellettuale che ha permesso la diffusione delle sue idee. [cite: 62]"
+    }
+  ]
+}
+
+        

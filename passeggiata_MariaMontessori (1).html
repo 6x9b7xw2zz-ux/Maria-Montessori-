@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Itinerario Maria Montessori a Roma</title>
+    <style>
+        :root {
+            --primary: #2e7d32;
+            --secondary: #1565c0;
+            --accent: #ffb300;
+            --bg: #f8f9fa;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: var(--bg);
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: white;
+            border-bottom: 5px solid var(--primary);
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        h1 { color: var(--primary); margin: 0; font-size: 2.2em; }
+        .subtitle { color: #666; font-size: 1.2em; margin-top: 10px; }
+
+        /* Stile Mappa */
+        .map-container {
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+        }
+        .map-frame {
+            width: 100%;
+            height: 450px;
+            border: none;
+            border-radius: 8px;
+        }
+
+        /* Stile Tappe */
+        .tappa {
+            background: white;
+            margin-bottom: 30px;
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 8px solid var(--secondary);
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+            position: relative;
+        }
+        .tappa-badge {
+            position: absolute;
+            top: -15px;
+            left: -15px;
+            background: var(--secondary);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2em;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        h3 { color: var(--secondary); margin-top: 0; }
+        .address { font-weight: bold; color: #d32f2f; margin-bottom: 10px; display: block; }
+        
+        .info-box {
+            background: #e3f2fd;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            font-size: 0.95em;
+        }
+        .curiosita {
+            background: #fff8e1;
+            border-left: 4px solid var(--accent);
+            padding: 15px;
+            margin-top: 15px;
+            font-style: italic;
+        }
+        
+        .transport {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 15px;
+            padding: 10px;
+            background: #f1f1f1;
+            border-radius: 6px;
+            font-size: 0.9em;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #888;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Sulle orme di Maria Montessori</h1>
+    <p class="subtitle">Un viaggio culturale in 5 tappe attraverso Roma</p>
+    <p style="font-size: 0.9em;">A cura di Flavia Marani - Corso di Ingegneria Gestionale</p>
+</header>
+
+<div class="container">
+    
+    <section class="map-container">
+        <h3>Mappa Virtuale dell'Itinerario</h3>
+        <iframe class="map-frame" 
+            src="https://www.openstreetmap.org/export/embed.html?bbox=12.4600%2C41.8850%2C12.5350%2C41.9200&layer=mapnik&marker=41.9120%2C12.4760">
+        </iframe>
+        <p style="font-size: 0.8em; color: #666; margin-top: 10px;">
+            *La mappa mostra l'area di interesse tra Villa Borghese (A), Termini (B), San Lorenzo (C) e il Verano (D).
+        </p>
+    </section>
+
+    <article class="tappa" style="border-left-color: #4CAF50;">
+        <div class="tappa-badge" style="background: #4CAF50;">A</div>
+        <h3>Tappa 1: Explora - Il Museo dei Bambini</h3>
+        <span class="address">Via Flaminia 80/86</span>
+        <p>Uno spazio interattivo dai 0 agli 11 anni basato sul "learning by doing". Qui i bambini sperimentano la realtà attraverso il gioco e l'esplorazione diretta.</p>
+        <div class="transport">
+            <span>🚇 <strong>Spostamento:</strong> Cammina 400m verso Metro A (Flaminia) → 3 fermate fino a Repubblica.</span>
+        </div>
+    </article>
+
+    <article class="tappa" style="border-left-color: #2196F3;">
+        <div class="tappa-badge" style="background: #2196F3;">B</div>
+        <h3>Tappa 2: Museo Storico della Didattica Mauro Laeng</h3>
+        <span class="address">Piazza della Repubblica 10</span>
+        <p>Situato nel cuore di Roma, conserva la memoria dei metodi educativi italiani. È fondamentale per capire come il pensiero di Montessori si sia inserito nella storia della scuola.</p>
+        <div class="transport">
+            <span>🚇 <strong>Spostamento:</strong> Metro A (Repubblica) → 2 fermate fino a Vittorio Emanuele → 1.1km a piedi.</span>
+        </div>
+    </article>
+
+    <article class="tappa" style="border-left-color: #9c27b0;">
+        <div class="tappa-badge" style="background: #9c27b0;">C</div>
+        <h3>Tappa 3: La Prima "Casa dei Bambini"</h3>
+        <span class="address">Via dei Marsi 58, San Lorenzo</span>
+        <p>Il cuore pulsante del metodo. Inaugurata nel 1907 in un quartiere allora povero, dimostrò al mondo che ogni bambino ha un potenziale infinito se lasciato libero di apprendere.</p>
+        <div class="curiosita">
+            <strong>Perché San Lorenzo?</strong> Era un quartiere operaio difficile. Montessori scelse questo luogo per riscattare i bambini attraverso l'ordine, la bellezza e l'autonomia.
+        </div>
+        <div class="transport">
+            <span>🚌 <strong>Spostamento:</strong> Bus 71 da P.le Tiburtino (3 fermate) fino a Verano.</span>
+        </div>
+    </article>
+
+    <article class="tappa" style="border-left-color: #607d8b;">
+        <div class="tappa-badge" style="background: #607d8b;">D</div>
+        <h3>Tappa 4: Cimitero Monumentale del Verano</h3>
+        <span class="address">Piazzale del Verano 1</span>
+        <p>Luogo di memoria che ospita la tomba della famiglia Montessori. Rappresenta il legame eterno tra la scienziata e la città dove la sua rivoluzione ebbe inizio.</p>
+    </article>
+
+</div>
+
+<footer>
+    <p>Progetto realizzato sulla base del materiale "Sulle orme di Maria Montessori" [cite: 1, 3, 7]</p>
+</footer>
+
+</body>
+</html>
